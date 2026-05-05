@@ -2,74 +2,25 @@
 
 # Programmation
 
-```{toctree}
-:maxdepth: 2
-:hidden:
-:numbered: 2
-
-dessiner
-definir
-colorier
-repeter
-
-cercler
-parametrer
-parcourir
-positionner
-
-write
-iterer
-renvoyer
-randomiser
-
-decider
-ordonner
-graphe
-reutiliser
-
-questionner
-ecrire
-attendre
-
-grouper
-trier
-turtleart
-
-projet
-
-onkey
-lambda
-onclick
-onclick2
-onclick3
-
-ontimer
-turtle
-
-class
-inherit
-math
-dict
-color
-
-set
-bool
-bit
-recursif
-vector
-
-force
-idees
-```
-
+````{htmlonly}
 ```{toctree}
 :maxdepth: 2
 :hidden:
 :numbered: 0
 
-projets/index
-annexe
+turtle/index
 ```
+````
+
+````{htmlonly}
+```{toctree}
+:maxdepth: 2
+:hidden:
+:numbered: 0
+
+formel/index
+```
+````
 
 Programmer peut être facile. Si vous savez déjà dessiner, écrire et calculer, alors c'est un petit pas pour écrire votre premier programme.
 Quand vous envoyez un message avec WhatsApp, postez une image sur Instagram ou parlez à Siri, vous interagissez avec votre smartphone ou votre ordinateur. Mais comment ça fonctionne ?
